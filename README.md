@@ -1,5 +1,4 @@
 # 🚀 LivraGo - Plateforme de Livraison au Gabon
-# 🚀 LivraGo - Plateforme de Livraison au Gabon
 
 Guide d'installation et de démarrage rapide du projet Laravel.
 
