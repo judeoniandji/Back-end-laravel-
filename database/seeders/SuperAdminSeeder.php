@@ -30,7 +30,6 @@ class SuperAdminSeeder extends Seeder
         $admin = User::firstOrCreate(
             ['email' => 'admin@livrago.ga'],
             [
-                'name' => 'Super Admin',
                 'first_name' => 'Super',
                 'last_name' => 'Admin',
                 'phone' => '+241000000000',

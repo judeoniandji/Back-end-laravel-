@@ -89,19 +89,15 @@ class DeliveryZoneSeeder extends Seeder
             if (!$existingZone) {
                 DeliveryZone::create([
                     'name' => $zoneData['name'],
-                    'description' => $zoneData['description'] ?? null,
                     'extra_fee' => $zoneData['extra_fee'],
                     'coordinates' => $zoneData['coordinates'] ?? null,
-                    'sort_order' => $zoneData['sort_order'],
                     'is_active' => $zoneData['is_active'] ?? true,
                 ]);
                 $created++;
                 $this->command->info("✓ Zone créée: {$zoneData['name']} (+{$zoneData['extra_fee']} XAF)");
             } else {
                 $existingZone->update([
-                    'description' => $zoneData['description'] ?? $existingZone->description,
                     'extra_fee' => $zoneData['extra_fee'],
-                    'sort_order' => $zoneData['sort_order'],
                     'is_active' => $zoneData['is_active'] ?? $existingZone->is_active,
                 ]);
                 $updated++;

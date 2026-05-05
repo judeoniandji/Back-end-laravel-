@@ -31,6 +31,12 @@ php artisan key:generate
 
 php artisan storage:link
 
+php artisan migrate
+
+php artisan db:seed
+
+ php artisan shield:generate --all --ignore-existing-policies
+
 
 npm run build
 #  ou en développement :
@@ -45,3 +51,5 @@ php artisan serve
 text
 Email: admin@livrago.ga
 Mot de passe: admin123
+
+

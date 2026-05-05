@@ -39,7 +39,6 @@ class DatabaseSeeder extends Seeder
             RolesSeeder::class,
             SuperAdminSeeder::class,
 
-            ServiceSeeder::class,
             SlideSeeder::class,
             VehicleTypeSeeder::class
         ]);

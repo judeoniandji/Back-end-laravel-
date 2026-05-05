@@ -28,7 +28,6 @@ class WalletSystemSeeder extends Seeder
             [
                 'user_id' => null,
                 'available_balance' => 0,
-                'frozen_balance' => 0,
                 'is_active' => true,
             ]
         );
@@ -42,7 +41,6 @@ class WalletSystemSeeder extends Seeder
             [
                 'user_id' => null,
                 'available_balance' => 0,
-                'frozen_balance' => 0,
                 'is_active' => true,
             ]
         );
