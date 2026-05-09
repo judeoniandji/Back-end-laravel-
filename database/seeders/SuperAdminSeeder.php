@@ -50,7 +50,7 @@ class SuperAdminSeeder extends Seeder
         $this->command->info('🎉 ' . str_repeat('=', 50));
         $this->command->newLine();
 
-        $this->command->line("   📧 Email: \033[32mkoviamendosse3@gmail.com\033[0m");
+        $this->command->line("   📧 Email: \033[32mlivrago@gmail.com\033[0m");
         $this->command->line("   🔑 Mot de passe: \033[32m12345678\033[0m");
         $this->command->line("   🌍 Pays: \033[33m" . ($gabon ? $gabon->name : 'Gabon') . "\033[0m");
         $this->command->line("   💰 Devise: \033[33m" . ($currencyCode ? $currencyCode->code : config('app.base_currency')) . "\033[0m");

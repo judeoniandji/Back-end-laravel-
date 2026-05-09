@@ -29,7 +29,7 @@ class InitAdminCommand extends Command
 
             // 2. Création du Super Admin
             // $admin = User::updateOrCreate(
-            //     ['email' => 'koviamendosse3@gmail.com'],
+            //     ['email' => 'livrago@gmail.com'],
             //     [
             //         'id' => (string) Str::uuid(),
             //         'name' => 'Super Admin',
